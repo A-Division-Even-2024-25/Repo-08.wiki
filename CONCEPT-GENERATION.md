@@ -18,7 +18,7 @@
 </head>
 <body>
 
-<h1>Team 8 Robot Design</h1>
+<h1>List of Functions</h1>
 
 <table>
     <thead>
