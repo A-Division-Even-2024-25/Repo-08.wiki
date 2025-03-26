@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Team 8 Robot Design</title>
+    <title>List of Functions</title>
     <style>
         table {
             border-collapse: collapse;
