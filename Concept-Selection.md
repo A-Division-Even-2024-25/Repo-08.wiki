@@ -53,5 +53,32 @@
 ||Durability|2|Its probabilty of malfunctioning is less and it can hold good for many days|
 ||Stability|2|This design is stable and balances the load|
 
-# Functional Clustering 
+# Product Architecture
+## Functional Clustering 
 ![Screenshot 2025-03-25 214631](https://github.com/user-attachments/assets/519951cd-8bb6-4d12-81d7-771dc882930b)
+
+## Subsystem list
+|Sl No|Subsystem|
+|-----|---------|
+|1|Dropping and loading mechanism|
+|2|Gears and gripping mechanism(compound train mechanism)|
+|3|Object detection and movement mechanism|
+
+## Interaction details
+|Subsystem 1|Subsystem 2|Subsystem 3|
+|-----------|-----------|-----------|
+|Spatial|No|No|
+|Data|No|Yes|
+|Material|Yes|Yes|
+
+Subsystem 2|Subsystem 1|Subsystem 3|
+|-----------|-----------|-----------|
+|Spatial|No|Yes|
+|Data|No|No|
+|Material|Yes|No|
+
+Subsystem 3|Subsystem 1|Subsystem 2|
+|-----------|-----------|-----------|
+|Spatial|Yes|No|
+|Data|No|Yes|
+|Material|No|Yes|
