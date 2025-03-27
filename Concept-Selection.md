@@ -52,3 +52,6 @@
 ||Installation|-1|Need to position the bot on the rope given space between wheels and bot is less|
 ||Durability|2|Its probabilty of malfunctioning is less and it can hold good for many days|
 ||Stability|2|This design is stable and balances the load|
+
+# Functional Clustering 
+![Screenshot 2025-03-25 214631](https://github.com/user-attachments/assets/519951cd-8bb6-4d12-81d7-771dc882930b)
