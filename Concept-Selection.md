@@ -29,3 +29,26 @@
 ## Design 4
 ![design 4](https://github.com/user-attachments/assets/49422f45-dfd8-4b19-98d8-d9afa7beea48)
 
+# Justification for the scores given
+|Design No|Objective|Score Allocated|Justification for the score|
+|---------|---------|---------------|---------------------------|
+|1|Safety|2|It is compact and always holds good  with  the rope|
+||Ease of use|-1|It is not easy to use as the design is more complicated|
+||Installation|0|Bot can be placed on the rope|
+||Durability|2|It's dependent on simple mechanics hence, probability of malfunctioning is less|
+||Stability|1|It will be stable throughout the movement of the bot and the load is also carried properly|
+|2|Safety|Datum|
+||Ease of use|Datum|
+||Installation|Datum|
+||Durability|Datum|
+||Stability|Datum
+|3|Safety|1|Chances are there ,that it bounces off the rope|
+||Ease of use|0|Usage is similar to that of Datum|
+||Installation|0|Uses same mechanisum as Datum ,just palcing over the bot|
+||Durability|0|Uses same material|
+||Stability|1|Uses 2 ropes and the bot is broder than Datum|
+|4|Safety|2|This design ensures that it is strong enough to handle weight|
+||Ease of use|1|Robot can be deployed more quickly and efficiently allowing it to complete task faster|
+||Installation|-1|Need to position the bot on the rope given space between wheels and bot is less|
+||Durability|2|Its probabilty of malfunctioning is less and it can hold good for many days|
+||Stability|2|This design is stable and balances the load|
