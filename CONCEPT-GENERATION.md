@@ -66,7 +66,3 @@
 </body>
 </html>
 
-
-## Problem Definition: 
-
-The functions required for the robot include travelling along a rope while carrying and unloading a load using a linkage mechanism. It will be semi-automatic, controlled by an Arduino, and use a wheel with a gear mechanism for movement. Sensors will detect the destination for unloading and identify obstacles for an emergency stop. The robot will remain well-balanced to prevent falling and will reverse its direction to return to the starting point after unloading.
