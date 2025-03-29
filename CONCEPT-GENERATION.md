@@ -44,3 +44,8 @@
 
 # Generated concepts designs:
 
+# Design 1
+![design 1](https://github.com/user-attachments/assets/0e175d09-bf51-4ba2-bac1-150506e95002)
+
+
+
