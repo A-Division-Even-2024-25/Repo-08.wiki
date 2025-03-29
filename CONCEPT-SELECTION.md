@@ -20,6 +20,7 @@
 |Accuracy|6|0|Datum|0|+|
 |Safety|9|++|Datum|+|++|
 |Transversing an inclined rope|9|+|Datum|+|+|
+|Total||41|00|37|69|
 
 
 
