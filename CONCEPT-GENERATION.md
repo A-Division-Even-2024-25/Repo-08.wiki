@@ -45,21 +45,21 @@
 # Generated concepts designs:
 
 # Design 1
-### Siddarth Ravi Kadat
+Siddarth Ravi Kadat
 
 ![design 1](https://github.com/user-attachments/assets/0e175d09-bf51-4ba2-bac1-150506e95002) 
 # Design 2
-### Anish Sanjay Naik
+Anish Sanjay Naik
 
 ![design 2](https://github.com/user-attachments/assets/58c04e0f-8c9e-4db0-b2d8-e474af066ab6)
 
 ## Design 3
-### Bhuvan Malavadkar 
+Bhuvan Malavadkar 
 
 ![design 3](https://github.com/user-attachments/assets/9b0dbb7c-5181-45b0-a2c4-0bab651820d9)
 
 ## Design 4
-### Shreyas S Gunari
+Shreyas S Gunari
 ![design 4](https://github.com/user-attachments/assets/49422f45-dfd8-4b19-98d8-d9afa7beea48)
 
 
