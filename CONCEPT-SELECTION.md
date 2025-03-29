@@ -20,8 +20,7 @@
 |Accuracy|6|0|Datum|0|+|
 |Safety|9|++|Datum|+|++|
 |Transversing an inclined rope|9|+|Datum|+|+|
-## Design 1
-![design 1](https://github.com/user-attachments/assets/0e175d09-bf51-4ba2-bac1-150506e95002)
+
 ## Design 2
 ![design 2](https://github.com/user-attachments/assets/58c04e0f-8c9e-4db0-b2d8-e474af066ab6)
 ## Design 3
