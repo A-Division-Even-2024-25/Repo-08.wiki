@@ -39,13 +39,13 @@
 ||Stability|Datum
 |3|Safety|1|Chances are there ,that it bounces off the rope|
 ||Ease of use|0|Usage is similar to that of Datum|
-||Installation|0|Uses same mechanisum as Datum ,just palcing over the bot|
+||Installation|0|Uses same mechanism as Datum ,just placing over the bot|
 ||Durability|0|Uses same material|
-||Stability|1|Uses 2 ropes and the bot is broder than Datum|
+||Stability|1|Uses 2 ropes and the bot is broader than Datum|
 |4|Safety|2|This design ensures that it is strong enough to handle weight|
 ||Ease of use|1|Robot can be deployed more quickly and efficiently allowing it to complete task faster|
 ||Installation|-1|Need to position the bot on the rope given space between wheels and bot is less|
-||Durability|2|Its probabilty of malfunctioning is less and it can hold good for many days|
+||Durability|2|Its probability of malfunctioning is less and it can hold good for many days|
 ||Stability|2|This design is stable and balances the load|
 
 # Product Architecture
