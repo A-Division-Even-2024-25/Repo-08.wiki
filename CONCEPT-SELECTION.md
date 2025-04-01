@@ -24,7 +24,7 @@
 
 
 
-# Justification for the scores given
+# Justification for scores given
 |Design No|Objective|Score Allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
 |1|Safety|2|It is compact and always holds good  with  the rope|
