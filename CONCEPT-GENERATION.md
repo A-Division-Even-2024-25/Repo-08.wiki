@@ -8,7 +8,7 @@
 |05.|The robot should be semi-controlled.| The Arduino should be used to make the robot semi-automatic.|
 |06.|There should be emergency stop.| When there is an obstacle while travelling it should stop without getting damaged.|
 |07.|The robot should slide.| the body of the robot should slide on the rope.|
-|06.|It should follow the principles of gyroscope.| It should balance correctly and have the required centre of axis.|
+|08.|It should follow the principles of gyroscope.| It should balance correctly and have the required centre of axis.|
 
 
 # Function Tree:
