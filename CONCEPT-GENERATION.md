@@ -4,10 +4,11 @@
 |01.|The robot should travel on the rope. |It should use wheel with gear mechanism.|
 |02.|The robot should carry some load. | It should loaded from front and unloaded from slit in down with linkage mechanism. |
 |03.|The robot should not fall while travelling.| It should be well balanced. |
-|04.|The robot should unload at destination.| It should unload load by detecting the destination.|
+|04.|The robot should unload at destination by showing an indication.| It should unload load by detecting the destination.|
 |05.|The robot should be semi-controlled.| The Arduino should be used to make the robot semi-automatic.|
 |06.|There should be emergency stop.| When there is an obstacle while travelling it should stop without getting damaged.|
-
+|07.|The robot should slide.| the body of the robot should slide on the rope.|
+|06.|It should follow the principles of gyroscope.| It should balance correctly and have the required centre of axis.|
 
 
 # Function Tree:
