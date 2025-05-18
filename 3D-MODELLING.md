@@ -11,6 +11,8 @@
 ![Screenshot (131)](https://github.com/user-attachments/assets/07be59c0-5621-4dd6-929e-b9188033558b)
 
 ### FIG 5 : BOX FACE : 3
+![Screenshot (134)](https://github.com/user-attachments/assets/70d58baa-b3ae-4417-830c-6cbed364f64d)
+
 
 ### FIG 6: HING
 ![Screenshot (132)](https://github.com/user-attachments/assets/4a6f82d0-0689-42b7-87ac-75bfb161acbe)
