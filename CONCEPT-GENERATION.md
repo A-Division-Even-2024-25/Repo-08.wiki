@@ -61,7 +61,8 @@ Bhuvan Malavadkar
 
 ## Design 4
 Shreyas S Gunari
-![design 4](https://github.com/user-attachments/assets/49422f45-dfd8-4b19-98d8-d9afa7beea48)
+![WhatsApp Image 2025-05-18 at 21 34 27_b7341a6e](https://github.com/user-attachments/assets/a5a8b8e2-3866-4bca-a265-80295eb36a66)
+
 
 
 
