@@ -15,4 +15,6 @@
 ### FIG 6: HING
 ![Screenshot (132)](https://github.com/user-attachments/assets/4a6f82d0-0689-42b7-87ac-75bfb161acbe)
 
-### FIG 8: BOX
+### FIG 8: Hook Support Arms
+![Screenshot (133)](https://github.com/user-attachments/assets/2131ba96-c4ad-4ba8-980a-7f1d39552139)
+
