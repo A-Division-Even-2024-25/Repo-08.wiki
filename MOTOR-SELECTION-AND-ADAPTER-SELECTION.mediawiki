@@ -1,6 +1,7 @@
-# MOTOR SIZING
+#MOTOR SIZING
 
-Sl No	Object	Quantity	Mass (in kg)
+|SI No|	Object	Quantity | Mass (in kg)|
+
 
 01.	Container / BOX	1	0.500 x 1 = 0.500
 
