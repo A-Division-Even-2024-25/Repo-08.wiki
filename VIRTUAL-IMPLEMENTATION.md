@@ -53,23 +53,3 @@
 
 ![WhatsApp Image 2025-05-18 at 19 54 21_ae7b0ec4](https://github.com/user-attachments/assets/05811d92-90cb-48b9-bc3c-db6d158fdd57)
 
-
-
-
-
-
-
-
-
-
-
-
-
-# **3-D MODELLING**
-
-
-# **CIRCUIT DIAGRAMS**
-
-# **BILLS OF MATERIAL**
-
-# **FLOW CHART**
