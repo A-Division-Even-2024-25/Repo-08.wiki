@@ -1,0 +1,19 @@
+# MOTOR SIZING
+
+Sl No	Object	Quantity	Mass (in kg)
+
+01.	Container / BOX	1	0.550 x 1 = 0.550
+
+02.	Hinge	3	0.279 x 3 = 0.837
+
+03.	DC motor	1	0.165 x 1 = 0.165
+
+04.	Spur gear (large)	2	0.03 x 2 = 0.06
+
+05.	Spur gear (small)	1	0.018 x 1 = 0.018
+
+06.	Clamp	10	0.024 x 10 = 0.24
+
+07.	Servo motor	2	0.009 x 2 = 0.018
+
+# BATTERY SIZING
