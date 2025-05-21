@@ -2,7 +2,7 @@ MOTOR SIZING
 
 |SI No| Object|	Quantity| Mass (in kg)|
 |-----|-------|---------|-------------|
-|01.|Container / BOX|1|0.500 x 1 = 0.500|
+|01.|Container / BOX|1|0.100 x 1 = 0.100|
 |02.|Hinge|2|0.279 x 2 = 0.558|
 |03.|DC motor|2|0.165 x 2 = 0.330
 |04.|Spur gear (large)|2|0.03 x 2 = 0.06
