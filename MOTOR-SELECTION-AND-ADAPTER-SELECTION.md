@@ -1,4 +1,4 @@
-MOTOR SIZING
+# MOTOR SIZING
 
 |SI No| Object|	Quantity| Mass (in kg)|
 |-----|-------|---------|-------------|
@@ -47,3 +47,17 @@ Force on the motor = M x 9.8 = 1 N
 Torque including FOS of 1.5 = 0.102 x 1.5 x 7 = 1.071 kg-cm
 
 # BATTERY SIZING
+
+|SI NO|COMPONENTS|QUANTITY|OPERATING VOLTAGE|OPERATING CURRENT|TOTAL CURRENT|
+|-----|----------|--------|-----------------|-----------------|-------------|
+|01.|DC Geared Motor|1|12V|300mA|300 x 1 = 300mA|
+|02.|ESP 32|1|2.2V to 3.6V|150mA|150 x 1 = 150mA|
+|03.|LED|2|3.6V|30mA|30 x 2 = 60mA|
+|04.|Servo Motor|2|5V|650mA|650 x 2 = 1300mA|
+|05.|IR Sensor|2|3.6V|20mA|20 x 2 = 40mA|
+|06.|Buzzer|1|3V|20mA|20 x 1 = 20mA|
+
+TABLE 
+|     |For 12V|For 5V|
+|-----|-------|------|
+|Total Current|300mA|1500mA|
