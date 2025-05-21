@@ -3,7 +3,7 @@
 |SI No| Object|	Quantity| Mass (in kg)|
 |-----|-------|---------|-------------|
 |01.|Container / BOX|1|0.100 x 1 = 0.100|
-|02.|Hinge|2|0.279 x 2 = 0.558|
+|02.|Hinge|2|0.05 x 2 = 0.1|
 |03.|DC motor|2|0.165 x 2 = 0.330
 |04.|Spur gear (large)|2|0.03 x 2 = 0.06
 |05.|Spur gear (small)|1|0.018 x 1 = 0.018
