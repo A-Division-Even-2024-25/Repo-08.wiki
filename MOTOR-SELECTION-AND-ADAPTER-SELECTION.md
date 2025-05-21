@@ -4,13 +4,11 @@
 |-----|-------|---------|-------------|
 |01.|Container / BOX|1|0.100 x 1 = 0.100|
 |02.|Hinge|2|0.05 x 2 = 0.1|
-|03.|DC motor|2|0.165 x 2 = 0.330
-|04.|Spur gear (large)|2|0.03 x 2 = 0.06
-|05.|Spur gear (small)|1|0.018 x 1 = 0.018
-|06.|Clamp|10|0.024 x 10 = 0.24
-|07.|Servo motor|2|0.009 x 2 = 0.018
+|03.|DC motor|1|0.180 x 1 = 0.180|
+|04.|Spur gear (large)|4|0.03 x 4= 0.12|
+|05.|Servo motor|2|0.009 x 2 = 0.018
 
-Total Mass of the Robot = 0.500 + 0.558 + 0.330 + 0.06 + 0.018 + 0.24 + 0.018 = 1.754 kg
+Total Mass of the Robot = 0.100 + 0.1+ 0.180 + 0.12 + 0.18  = 0.518 kg
 
 FORCE
 
