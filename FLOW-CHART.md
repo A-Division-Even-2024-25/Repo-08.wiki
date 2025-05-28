@@ -1,12 +1,12 @@
-LOADING AND DROPPING MECHANISM:
+### LOADING AND DROPPING MECHANISM:
 
-![!stflowchart](https://github.com/user-attachments/assets/ae3b33f2-c4f3-43c5-aeda-27035cc39076)
+![WhatsApp Image 2025-05-22 at 00 42 24_0799e9c5](https://github.com/user-attachments/assets/0af5b502-fae3-413b-be70-4cdefe6ec2a5)
 
-OBJECT DETECTION MECHANISM:
+### OBJECT DETECTION MECHANISM:
 
-![2flowchart](https://github.com/user-attachments/assets/ee3bee47-3a77-4919-b035-d294ab73784d)
+![WhatsApp Image 2025-05-22 at 00 42 05_fe0f481b](https://github.com/user-attachments/assets/51526ef3-27ea-40b2-87fd-10b9a84ec2cb)
 
-OVERALL FLOWCHART:
+### OVERALL FLOWCHART:
 
-![flowchartJ](https://github.com/user-attachments/assets/69f6a665-2667-48f0-b5ce-1173cb4a0dce)
+![WhatsApp Image 2025-05-22 at 00 42 33_699c78e6](https://github.com/user-attachments/assets/316b4959-bea5-4231-95df-8fb2b8d16808)
 
