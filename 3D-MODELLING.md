@@ -4,10 +4,12 @@
 
 ### FIG 2 : Adjustment Arm (Large)
 
-![Screenshot (129)](https://github.com/user-attachments/assets/491db4e2-1e2d-49d9-b161-d64981b5b85b)
+![Screenshot (151)](https://github.com/user-attachments/assets/d46ba964-c790-417c-9e09-4c550d09e5a4)
 
 ### FIG 3 : Adjustment Arm (Small)
-![Screenshot (130)](https://github.com/user-attachments/assets/d974ec3c-6f97-43c9-94ab-858f8790696c)
+
+![Screenshot (152)](https://github.com/user-attachments/assets/d8123ff3-d55c-4da0-a639-c2b7c7fd28b2)
+
 
 ### FIG 4 : L Bracket
 
@@ -24,7 +26,7 @@
 
 ### FIG 8: Hook Support Arms
 
-![Screenshot (141)](https://github.com/user-attachments/assets/e4793377-6d5d-4a39-aa02-a9d7ebe541c6)
+![Screenshot (149)](https://github.com/user-attachments/assets/cb787b35-0eee-4dc9-b9c0-eed6629d2336)
 
 
 ### FIG 9: Gear:
@@ -44,6 +46,10 @@
 
 ### FIG 12: Container/Box: 
 
-![Screenshot (142)](https://github.com/user-attachments/assets/6368bc56-944f-4be0-a596-cc60b5b740c4)
+![Screenshot (150)](https://github.com/user-attachments/assets/8570c27a-db74-426e-8619-d63089a199d8)
+
+### FIG 13: Ratchet
+
+![Screenshot (148)](https://github.com/user-attachments/assets/0ff2b755-a3d1-484e-b882-52a9b6214020)
 
 
