@@ -1,7 +1,9 @@
 ### FIG 1: Adjustable Mounting Brackets
-![Screenshot (128)](https://github.com/user-attachments/assets/86c49c1b-942d-42e1-b3f3-d8e9d1251de4)
+
+![Screenshot (144)](https://github.com/user-attachments/assets/1d18669a-d4d9-4ee1-acae-8771c183e362)
 
 ### FIG 2 : Adjustment Arm (Large)
+
 ![Screenshot (129)](https://github.com/user-attachments/assets/491db4e2-1e2d-49d9-b161-d64981b5b85b)
 
 ### FIG 3 : Adjustment Arm (Small)
@@ -9,10 +11,11 @@
 
 ### FIG 4 : L Bracket
 
-![Screenshot (140)](https://github.com/user-attachments/assets/457e077a-e33d-4955-baf6-34b44d1541b0)
+![Screenshot (146)](https://github.com/user-attachments/assets/678b12f4-e46f-4483-853a-e8a31249fddb)
 
 
 ### FIG 5 : BOX FACE : 3
+
 ![Screenshot (134)](https://github.com/user-attachments/assets/70d58baa-b3ae-4417-830c-6cbed364f64d)
 
 
