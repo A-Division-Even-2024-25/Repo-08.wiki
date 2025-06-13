@@ -14,7 +14,7 @@
 | 12            | 1              | 1/6/25   | BOX FACE 2               | Acrylic Sheet       | L=200MM, WID=136MM           | 1        |
 | 13            | 2              | 1/6/25   | BOX FACE 3               | Acrylic Sheet       | L=142MM, WID=136MM           | 1        |
 | 14            | 2              | 1/6/25   | BOX FACE 4               | Acrylic Sheet       | L=200MM, WID=136MM           | 1        |
-| 15            | 2              | 3/6/25   | NUT AND BOLT             | Nut and Bolt        | L=40MM, WID=5MM              | 50       |
+| 15            | 2              | 3/6/25   | NUT AND BOLT             | Nut and Bolt        | L=40MM, WID=5MM              | 10       |
 | 16            | 2              | 4/6/25   | BOX TOP                  | Acrylic Sheet       | L=200MM, WID=142MM           | 1        |
 | 17            | 2              | 4/6/25   | BOX MIDDLE               | Acrylic Sheet       | L=192MM, WID=141MM           | 1        |
 | 18            | 2              | 4/6/25   | L - CLAMP NUT AND BOLT   | Nut and Bolt        | 1/2 INCH                     | 12       |
