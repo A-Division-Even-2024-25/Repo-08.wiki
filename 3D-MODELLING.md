@@ -58,5 +58,10 @@
 
 ![Screenshot (154)](https://github.com/user-attachments/assets/f3e58e45-d43c-42cd-a99c-f6e73dd9883b)
 
+## FINAL ASSEMBLING:
+
+![WhatsApp Image 2025-05-28 at 17 21 11_611dfed3](https://github.com/user-attachments/assets/73e19917-6392-4ace-a8bf-61f3f30fa984)
+
+
 
 
