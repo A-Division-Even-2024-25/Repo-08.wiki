@@ -3,12 +3,12 @@
 |SI No| Object|	Quantity| Mass (in kg)|
 |-----|-------|---------|-------------|
 |01.|Container / BOX|1|0.100 x 1 = 0.100|
-|02.|Hinge|2|0.05 x 2 = 0.1|
+|02.|Hinge|1| 0.1|
 |03.|DC motor|1|0.180 x 1 = 0.180|
 |04.|Spur gear (large)|4|0.03 x 4= 0.12|
-|05.|Servo motor|2|0.009 x 2 = 0.018
+|05.|Servo motor|1|0.009 x 1 = 0.009
 
-Total Mass of the Robot = 0.100 + 0.1+ 0.180 + 0.12 + 0.18  = 0.518 kg
+Total Mass of the Robot = 0.100 + 0.1+ 0.180 + 0.12 + 0.009  = 0.509 kg
 
 FORCE
 
@@ -51,9 +51,9 @@ Torque including FOS of 1.5 = 0.102 x 1.5 x 7 = 1.071 kg-cm
 |01.|DC Geared Motor|1|12V|300mA|300 x 1 = 300mA|
 |02.|ESP 32|1|2.2V to 3.6V|150mA|150 x 1 = 150mA|
 |03.|LED|2|3.6V|30mA|30 x 2 = 60mA|
-|04.|Servo Motor|2|5V|650mA|650 x 2 = 1300mA|
+|04.|Servo Motor|1|5V|650mA|650 x 1 = 650mA|
 |05.|IR Sensor|2|3.6V|20mA|20 x 2 = 40mA|
-|06.|Buzzer|1|3V|20mA|20 x 1 = 20mA|
+
 
 TABLE 
 |     |For 12V|For 5V|
