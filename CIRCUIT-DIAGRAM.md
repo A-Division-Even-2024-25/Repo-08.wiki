@@ -1,2 +1,2 @@
 ### CIRCUIT DIAGRAM
-![IMG_20250521_232932 1](https://github.com/user-attachments/assets/603105dc-6185-495f-a4d5-46c154099c8e)
+![image](https://github.com/user-attachments/assets/b38adefc-a853-4036-99f4-8cc118bd8765)
