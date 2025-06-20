@@ -1,3 +1,4 @@
+### 6.4 FLOW CHART
 ### LOADING AND DROPPING MECHANISM:
 
 ![WhatsApp Image 2025-05-22 at 00 42 24_0799e9c5](https://github.com/user-attachments/assets/0af5b502-fae3-413b-be70-4cdefe6ec2a5)
